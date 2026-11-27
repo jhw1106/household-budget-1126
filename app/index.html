@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — The Alvarez Family Budget</title>
+<meta name="description" content="A household budget site for the Alvarez family: monthly planner, expense tracker, savings goals and reports. Works offline, on desktop and phone.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e8a33d'/%3E%3Cpath d='M16 7 L26 16 L23 16 L23 25 L9 25 L9 16 L6 16 Z' fill='%23143527'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">⌂</span>
+      <span class="brand-text">
+        <strong>HomeLedger</strong>
+        <small>The Alvarez family budget</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/planner" data-nav="planner">Planner</a>
+      <a href="#/tracker" data-nav="tracker">Tracker</a>
+      <a href="#/goals" data-nav="goals">Savings Goals</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+    </nav>
+    <div class="month-switch" role="group" aria-label="Choose month">
+      <button type="button" id="month-prev" aria-label="Previous month">‹</button>
+      <span id="month-label">November 2026</span>
+      <button type="button" id="month-next" aria-label="Next month">›</button>
+    </div>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> is a household budget notebook for the Alvarez family — Maya &amp; Tom, with Leo (9) and Sofia (6). The figures are their example household budget, stored only in this browser: add a transaction or change a plan and it is saved on this device, nothing leaves it.</p>
+    <p class="fineprint">Built as a static site: plain HTML, CSS and JavaScript, no accounts, no tracking, no network. <button type="button" class="link-button" id="reset-data">Reset to the example figures</button></p>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
